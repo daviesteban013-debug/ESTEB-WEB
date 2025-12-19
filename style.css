@@ -1,0 +1,252 @@
+:root {
+    --bg-color: #050505;       /* Negro profundo */
+    --card-bg: #111111;        /* Negro ligeramente más claro para tarjetas */
+    --primary-text: #ffffff;   /* Blanco */
+    --gold-main: #D4AF37;      /* Dorado Metálico */
+    --gold-hover: #b5902a;     /* Dorado oscuro para hovers */
+    --font-main: 'Helvetica Neue', sans-serif; /* Tipografía limpia */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--primary-text);
+    font-family: var(--font-main);
+    line-height: 1.6;
+}
+
+/* --- HEADER --- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: rgba(0,0,0,0.9);
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    border-bottom: 1px solid #333;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--gold-main);
+    text-transform: uppercase;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--primary-text);
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--gold-main);
+}
+
+.btn-gold {
+    border: 1px solid var(--gold-main);
+    padding: 10px 20px;
+    border-radius: 30px;
+    color: var(--gold-main);
+}
+
+.btn-gold:hover {
+    background-color: var(--gold-main);
+    color: var(--bg-color);
+}
+
+/* --- PLACEHOLDERS DE IMAGEN --- */
+.image-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Esto evita que la imagen se estire feo */
+    display: block;
+   
+   
+}
+
+/* --- HERO --- */
+.hero {
+    height: 90vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 80px;
+}
+
+.hero-bg-placeholder {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    object-fit: cover;
+    opacity: 0.4; /* Para que el texto dorado se lea bien encima */
+}
+
+.hero h1 {
+    font-size: 4rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.subtitle {
+    font-style: italic;
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+.status-badge {
+    border: 1px solid white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    display: inline-block;
+    font-size: 0.8rem;
+}
+
+/* --- SECCIONES GENERAL --- */
+section {
+    padding: 80px 10%;
+}
+
+.intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.intro h2 {
+    color: var(--gold-main);
+    margin-bottom: 20px;
+}
+
+/* --- SERVICIOS --- */
+.section-title {
+    font-size: 3rem;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 50px;
+    line-height: 1;
+}
+
+.gold-text {
+    color: var(--gold-main);
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+.card {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border: 1px solid #333;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: var(--gold-main);
+    transform: translateY(-5px);
+}
+
+.service-img {
+    height: 250px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    color: var(--gold-main);
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.card .price {
+    display: block;
+    margin: 20px 0;
+    font-weight: bold;
+    color: var(--gold-main);
+}
+
+.btn-outline-link {
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+    background: transparent;
+    border: 1px solid #555;
+    color: white;
+    padding: 10px 20px;
+    width: 100%;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+.btn-outline-link:hover {
+    border-color: var(--gold-main);
+    color: var(--gold-main);
+}
+
+/* --- TESTIMONIOS --- */
+.testimonial-grid {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.testimonial-card {
+    background-color: #fff; /* Contraste como en la imagen original, pero blanco sobre negro */
+    color: #000;
+    padding: 40px;
+    width: 350px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.testimonial-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: 0 auto 20px auto;
+    border: none;
+    background-color: #eee;
+}
+
+blockquote {
+    font-style: italic;
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+}
+
+cite {
+    font-weight: bold;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    display: block;
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    border-top: 1px solid #333;
+    color: #666;
+}
